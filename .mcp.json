@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "meta-ads": {
+      "command": "uvx",
+      "args": ["meta-ads-mcp"],
+      "env": {
+        "META_APP_ID": "808993651057693",
+        "META_ACCESS_TOKEN": "EAALfxoMyZAB0BPTZAfUNjvZBUXMeIKKUveGyP192pVKd29wZA5dNjFuwh9L6oSGUdLvXY3GsUy1zsJyzPtytHalmDdfZCkfGNClwoFOA0nebfM3I1ZADeOarvdy9eI9z3fbehkAqdvMthWBnhaHIYHT6HoUFR8kL9FJwoNUwcHZAF3YFF0nVQgV6kVYyBEZAvgOE"
+      }
+    }
+  }
+}
